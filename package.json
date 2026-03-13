@@ -1,0 +1,22 @@
+{
+    "name": "minecraft-discord-bot",
+    "version": "1.0.0",
+    "main": "index.js",
+    "type": "commonjs",
+    "scripts": {
+        "start": "node index.js"
+    },
+    "dependencies": {
+        "discord.js": "^14.25.1",
+        "isomorphic-fetch": "^3.0.0",
+        "minecraft-data": "^3.105.0",
+        "minecraft-protocol": "^1.64.0",
+        "minecraft-server-util": "^5.4.4",
+        "mineflayer": "^4.35.0",
+        "mineflayer-pathfinder": "^2.4.5",
+        "path": "^0.12.7",
+        "prismarine-schematic": "^1.2.3",
+        "prismarine-viewer": "^1.33.0",
+        "vec3": "^0.1.10"
+    }
+}

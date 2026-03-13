@@ -1,0 +1,40 @@
+{
+    "token": "PUT_YOUR_TOKEN_HERE",
+    "clientId": "PUT_CLIENT_ID_HERE",
+    "guildId": "PUT_GUILD_ID_HERE",
+    "statusChannelId": "1465453554390274299",
+    "server": {
+        "name": "Thund3RWorld",
+        "javaAddress": "PUT_SERVER_ADDRESS_HERE:48103",
+        "bedrockAddress": "PUT_BEDROCK_ADDRESS_HERE:19132"
+    },
+    "updateIntervalSeconds": 60,
+    "adminAlert": {
+        "enabled": true,
+        "pingRoleId": "PUT_ADMIN_PING_ROLE_ID_HERE",
+        "dmUserIds": [
+            "PUT_DM_USER_ID_1_HERE",
+            "PUT_DM_USER_ID_2_HERE"
+        ],
+        "alertChannelId": "1465453554390274299"
+    },
+    "aternos": {
+        "serverPageUrl": "https://aternos.org/server/"
+    },
+    "authorizedUsers": ["417343922172330005"],
+    "McBot": {
+        "mcHost": "PUT_MC_HOST_HERE",
+        "mcPort": 48103,
+        "mcBotUsernames": [
+            "ThunderMC",
+            "Thundermrasin92",
+            "TW_Saad",
+            "TW_Venom",
+            "TW_Venchick"
+        ],
+        "builderBots": ["ConstructionMike", "ConstructionMike2"],
+        "buildSpeedMs": 150,
+        "maxfilldepth": 10,
+        "conflictMode": "safe"
+    }
+}
